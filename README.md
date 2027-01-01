@@ -7,6 +7,3 @@
 ```bash
 brew install --cask ataberkturan/tap/killall
 ```
-
-> [!NOTE]
-> `killall` is added when KillAll 0.1 is released. Until then the command doesn't work.
